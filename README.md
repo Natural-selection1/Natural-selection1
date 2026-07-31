@@ -27,21 +27,21 @@ Bachelor in Engineering, Computer Science (To be graduated in 2027)。
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     503 commits         █████████░░░░░░░░░░░░░░░░   36.82 % 
-🌆 白天                     423 commits         ████████░░░░░░░░░░░░░░░░░   30.97 % 
-🌃 傍晚                     439 commits         ████████░░░░░░░░░░░░░░░░░   32.14 % 
-🌙 晚上                     1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+🌞 早晨                     396 commits         █████████░░░░░░░░░░░░░░░░   37.97 % 
+🌆 白天                     312 commits         ███████░░░░░░░░░░░░░░░░░░   29.91 % 
+🌃 傍晚                     334 commits         ████████░░░░░░░░░░░░░░░░░   32.02 % 
+🌙 晚上                     1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 ```
 📅 **星期五 时的我最有干劲** 
 
 ```text
-星期一                      134 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.81 % 
-星期二                      255 commits         █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
-星期三                      212 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.52 % 
-星期四                      199 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.57 % 
-星期五                      327 commits         ██████░░░░░░░░░░░░░░░░░░░   23.94 % 
-星期六                      100 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-星期日                      139 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
+星期一                      96 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
+星期二                      203 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+星期三                      142 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
+星期四                      162 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+星期五                      289 commits         ███████░░░░░░░░░░░░░░░░░░   27.71 % 
+星期六                      60 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
+星期日                      91 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
 ```
 
 
@@ -51,25 +51,47 @@ Bachelor in Engineering, Computer Science (To be graduated in 2027)。
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Rust                     16 hrs 5 mins       ███████████████████░░░░░░   76.72 % 
-TOML                     2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-TypeScript               1 hr 13 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.86 % 
-Markdown                 35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.82 % 
-JSON                     20 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+Rust                     14 hrs 29 mins      ██████████████░░░░░░░░░░░   57.70 % 
+Typst                    6 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   26.25 % 
+Other                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
+Markdown                 1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
+Svelte                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+```
+
+🤖 **AI Coding This Week** 
+
+```text
+⏱ AI Coding Time: 7 hrs 24 mins (29.47%)
+
+✍️ 74 lines written by AI, 871 lines written by hand (7.83% AI-written)
+
+🔤 23,543,318 Input Tokens, 754,261 Output Tokens
+
+💵 $140.00 Estimated AI Cost This Week
+
+🧠 21 AI Sessions, 76 AI Prompts
+
+GPT                      84 lines            █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 7.83% of written lines came from AI
+📝 Concise Prompter — average 161 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 94.56% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
 
 ```text
-Rust                     13 repos            ██████████████░░░░░░░░░░░   54.17 % 
-Python                   4 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-C++                      3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.33 % 
-C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+Rust                     11 repos            ██████████████░░░░░░░░░░░   55.00 % 
+Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
+Typst                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
 ```
 
 
 
 
- Last Updated on 18/04/2026 16:56:16 UTC
+ Last Updated on 31/07/2026 01:27:23 UTC
 <!--END_SECTION:waka-->

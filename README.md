@@ -27,21 +27,21 @@ Bachelor in Engineering, Computer Science (To be graduated in 2027)。
 **我是早鸟 🐤** 
 
 ```text
-🌞 早晨                     396 commits         █████████░░░░░░░░░░░░░░░░   37.97 % 
-🌆 白天                     312 commits         ███████░░░░░░░░░░░░░░░░░░   29.91 % 
-🌃 傍晚                     334 commits         ████████░░░░░░░░░░░░░░░░░   32.02 % 
-🌙 晚上                     1 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+🌞 早晨                     2496 commits        ███████░░░░░░░░░░░░░░░░░░   26.60 % 
+🌆 白天                     5283 commits        ██████████████░░░░░░░░░░░   56.30 % 
+🌃 傍晚                     1571 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+🌙 晚上                     34 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.36 % 
 ```
-📅 **星期五 时的我最有干劲** 
+📅 **星期三 时的我最有干劲** 
 
 ```text
-星期一                      96 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
-星期二                      203 commits         █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
-星期三                      142 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.61 % 
-星期四                      162 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
-星期五                      289 commits         ███████░░░░░░░░░░░░░░░░░░   27.71 % 
-星期六                      60 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-星期日                      91 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.72 % 
+星期一                      1062 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.32 % 
+星期二                      1322 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+星期三                      3880 commits        ██████████░░░░░░░░░░░░░░░   41.35 % 
+星期四                      1176 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
+星期五                      1530 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
+星期六                      59 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
+星期日                      355 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
 ```
 
 
@@ -51,47 +51,47 @@ Bachelor in Engineering, Computer Science (To be graduated in 2027)。
 🕑︎ 时区: Asia/Shanghai
 
 💬 编程语言: 
-Rust                     14 hrs 29 mins      ██████████████░░░░░░░░░░░   57.70 % 
-Typst                    6 hrs 35 mins       ███████░░░░░░░░░░░░░░░░░░   26.25 % 
-Other                    1 hr 55 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.69 % 
-Markdown                 1 hr 5 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 % 
-Svelte                   30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+Other                    3 hrs 38 mins       ███████████░░░░░░░░░░░░░░   42.75 % 
+Rust                     1 hr 43 mins        █████░░░░░░░░░░░░░░░░░░░░   20.23 % 
+Markdown                 38 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.48 % 
+Bash                     37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.38 % 
+TOML                     34 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.74 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 24 mins (29.47%)
+⏱ AI Coding Time: 3 hrs 39 mins (42.98%)
 
-✍️ 74 lines written by AI, 871 lines written by hand (7.83% AI-written)
+✍️ 0 lines written by AI, 185 lines written by hand (0.0% AI-written)
 
-🔤 23,543,318 Input Tokens, 754,261 Output Tokens
+🔤 2,152,371 Input Tokens, 74,418 Output Tokens
 
-💵 $140.00 Estimated AI Cost This Week
+💵 $28.87 Estimated AI Cost This Week
 
-🧠 21 AI Sessions, 76 AI Prompts
+🧠 8 AI Sessions, 41 AI Prompts
 
-GPT                      84 lines            █████████████████████████   100.00 % 
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 7.83% of written lines came from AI
-📝 Concise Prompter — average 161 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 94.56% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📄 Detailed Prompter — average 944 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **我最常使用 Rust** 
 
 ```text
-Rust                     11 repos            ██████████████░░░░░░░░░░░   55.00 % 
-Python                   4 repos             █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-TypeScript               2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   10.00 % 
-Typst                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
-JavaScript               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+Rust                     21 repos            ███████████████░░░░░░░░░░   61.76 % 
+Python                   5 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.71 % 
+Shell                    2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+Vue                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
+Typst                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
 ```
 
 
 
 
- Last Updated on 31/07/2026 01:27:23 UTC
+ Last Updated on 03/12/2026 09:15:17 UTC
 <!--END_SECTION:waka-->
